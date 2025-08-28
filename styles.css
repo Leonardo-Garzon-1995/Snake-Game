@@ -1,0 +1,11 @@
+body { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    background: whitesmoke; }
+
+canvas { 
+    background: #111;
+    image-rendering: pixelated;
+}
