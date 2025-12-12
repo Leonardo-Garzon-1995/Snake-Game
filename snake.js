@@ -87,7 +87,11 @@ function drawGame() {
         clearInterval(game);
         alert("Game Over!");
     }
+
+    
 }
 
 // Run game loop every 100ms
 let game = setInterval(drawGame, 100);
+
+
